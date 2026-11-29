@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1795928569
+time = 1795928829
 
 [handball]
 name = Handball
@@ -320,13 +320,14 @@ desc = Add-On Entrance
 [scoreboard_epl]
 name = Scoreboard Epl
 type = data
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_epl/scoreboard_epl_v1.tar
-size = 43745280
-sha256 = 97a3ab9163b6d875dc48bfee4cd0439ce84ed2016cec7b62d0c55dd86cf92d50
-parts = 2
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_epl/scoreboard_epl_v2.tar
+size = 429936640
+sha256 = acf90e216e7095f6f6b323842c45d0548ed968778b5210505bc7d733d3f1c46c
+local = 1
+parts = 17
 part_size = 26214400
-part_sha = f870fcd5d38e331d63ea2967f65e5b2fe2062c5499b69f82dee3c57c37bbfc31,10f40d816b31f512c5a2427951bacd38995d20d89e099c70846e197336a21620
+part_sha = f53e686edca2ef76170fd3e1a27bbf18af16adba014aae57c9e2358d8f616e3f,5c1d7fd90df1c9a73e4282c023a2413a77068b5024ca652d1afa5c746ff8d82e,663628b5c321717e32bf889102d3dee20ba43fe9580e4438111d9b32b644ff9a,093d904e6c806aacd92d4b19bf74f9318742a08602a4bedf257cc20296e0628b,6ff1ab7702190bf9aa6160d5b5c43f8132325ebf41e6a92b8930319baba21eb9,7438c611627fbfcadcd80e87600560e978270dc05c8f759493e7b6c556b425f4,cc05e88bb2c360c25cd4535a23dff26aaa0a6dc0b5c6bcd128a65af6e1e3eb49,5cb70af628ef1aed46400170d41459fea8e69c9d79e49f379113ba255a567a08,305a4b340d9a179f5e748cd19ac254af06b6ce0c158d6eb77350a675645179a2,2c4fb61c0e28f26d5d2ccc098ebcaa1f8553efa7ef2a5d91e2ddb4b105d2ea3a,e2b5c7297f6732b9783c7d2633fe1b54090c586a3236ecc742e5d0bd812969ec,3a7d0ecf6298390f3d7513f9c2b743a7cdd11e777120e58f8a1a51ba5b59a4fe,1e9d642eef2d240bb00b7fa48fd407926a6b4e5167821a8de563d62897d58696,b321e99297e47c40a3f1b4c3056d31c8dc10d11078439c799c3002549be8ddc9,60e07eb9b7ba125e04ca64612a2da282b749a6cee7750a9d129973bd45dd137e,832e8ccb364ef3de9db65a19eb1cb919d7089ee28f9555ae5a9a7470e05946c8,ee6d08e7b56dd98153019f2da701020e45ade8ea290574fb04732cf939687d60
 games = CUSA20317
 desc = Add-On Scoreboard
 
