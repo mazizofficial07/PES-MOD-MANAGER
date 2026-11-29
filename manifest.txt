@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1795945588
+time = 1795947545
 
 [handball]
 name = Handball
@@ -60,13 +60,13 @@ desc = Add-On Stadium
 [scoreboard_sets]
 name = Scoreboard Sets
 type = plugin
-version = 6
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_sets/scoreboard_sets_v6.tar
+version = 7
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_sets/scoreboard_sets_v7.tar
 size = 235520
-sha256 = c963acf162cd295f8ad562ed6da180954924c9073b14abdfad49bd85d89f010b
+sha256 = df49e995025973307eeb66503a3bafa4fd6fd9f5325d7c8206d415f07b6f97f5
 parts = 1
 part_size = 26214400
-part_sha = c963acf162cd295f8ad562ed6da180954924c9073b14abdfad49bd85d89f010b
+part_sha = df49e995025973307eeb66503a3bafa4fd6fd9f5325d7c8206d415f07b6f97f5
 prx = GoldHEN/plugins/scoreboard_sets.prx
 games = CUSA20317
 desc = Add-On Scoreboard
