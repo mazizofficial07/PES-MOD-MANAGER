@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796010962
+time = 1796011130
 
 [handball]
 name = Handball
@@ -87,13 +87,13 @@ desc = Add-On Scoreboard
 [scoreboard_sets_files]
 name = Scoreboard Sets Files
 type = mod
-version = 5
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_sets_files/scoreboard_sets_files_v5.tar
+version = 6
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_sets_files/scoreboard_sets_files_v6.tar
 size = 133120
-sha256 = 67d66fea11f52aa40d67ae59a3991cb8110e1ccb70fdd4218e1d96ecc3124fce
+sha256 = fe4179f908e1f3af0ad541542a86b72bf983a6ceda27a4031f2e505593d9660b
 parts = 1
 part_size = 26214400
-part_sha = 67d66fea11f52aa40d67ae59a3991cb8110e1ccb70fdd4218e1d96ecc3124fce
+part_sha = fe4179f908e1f3af0ad541542a86b72bf983a6ceda27a4031f2e505593d9660b
 games = CUSA20317
 desc = Add-On Scoreboard
 
