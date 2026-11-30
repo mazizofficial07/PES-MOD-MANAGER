@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796014778
+time = 1796014857
 
 [handball]
 name = Handball
@@ -401,12 +401,12 @@ desc = Add-On Scoreboard
 [tv_font]
 name = Tv Font
 type = data
-version = 2
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/tv_font/tv_font_v2.tar
-size = 64143360
-sha256 = db272cb72e19cf298aef2985b050db3cd807255a5b55d6834996ee52934e2986
+version = 3
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/tv_font/tv_font_v3.tar
+size = 65761280
+sha256 = 4278cb204381cef7e94a3b255ab321ed991c4695df8a1832cbe2cd7e5276c01e
 parts = 3
 part_size = 26214400
-part_sha = bb2c45c84c22e95a370d3abb2084834bf20ba8a118806e0edb9da9bd406742f2,572de668aaae63345b392fbb1cb58f7c6ca0c91f68fccb8b754ab043b9749aca,c2650c73e6b11b909939b059238622eb684613abdf13cbc340d5b1ba6147167f
+part_sha = f379a8eb1c8c839dcdae49cb6cd331481bf89d9f0a88274e3f80ec85663770e5,dedaf1419014cb5f1b92b2347573cbbbaac396eff3d29330abc64915bb04ed45,e73f3b25f1239e86fb45752816f730525e6b928fe1546fa58c81efdf9a1157b4
 games = CUSA20317
 desc = Add-On Scoreboard
