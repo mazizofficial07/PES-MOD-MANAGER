@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796136999
+time = 1796137364
 
 [handball]
 name = Handball
@@ -545,5 +545,19 @@ sha256 = ab7041842cd206cbaba587c134fafa8bbe7a218fed2d07ea9372394476e49031
 parts = 4
 part_size = 26214400
 part_sha = 27f4cb327ba1dbbc83cb57b41449f9d2740f184a09357be1efe85e358ef2c2ca,6f986eaa1b0ee195e625778cfede6db20ddec247ada800a6a4ae5f9c01d86414,ba6a6c032ac458f954a679504883406176f4fdf4e5d6f3e9f63157b969eafa22,ce4bbae91bd10ced4f207bea9704cd082dd97109e649de481ca175fbac38ec91
+games = CUSA18740
+desc = Add-On Entrance
+
+[add_on_entrance_sevent_v2]
+name = Add On Entrance Sevent V2
+type = data
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/add_on_entrance_sevent_v2/add_on_entrance_sevent_v2_v1.tar
+size = 161351680
+sha256 = 68187f26cd156aae8b795a2290ee7bdd7f730218f4ced6f02fb2641fc3951e21
+local = 1
+parts = 7
+part_size = 26214400
+part_sha = 5bf742f2c0c6a9a2209e4708aeb961114fcfa196734a12d54427f8bca0748134,3ed6b40444190488161f7bf95b8a48baf74b85ac1f3588f013406d04cc21755f,098c3ed060ecabd9869a6f3b028e17bfa6de97988a9139f4a1b7446f17e407d7,9875f2f2cfdbf2383652d9c269d26edb04fb3b0744cb0c23c98c9d74dfc7461b,0ab6ecd57e1a761685e54b286e4883f85f771db126ab0a9ad59188ce6dfaa3bc,4307d39f3e98c421bcde10a403d94ebc2bf2458f0fdbfb336327911d030f76ea,3f9b315f3729b14067bfd3f019d92b9342d1d12764f22a0de3c5dc47782fa0ae
 games = CUSA18740
 desc = Add-On Entrance
