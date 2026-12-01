@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796126965
+time = 1796128131
 
 [handball]
 name = Handball
@@ -210,13 +210,13 @@ desc = Add-On Logo
 [entrance]
 name = Entrance
 type = plugin
-version = 22
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/entrance/entrance_v22.tar
+version = 23
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/entrance/entrance_v23.tar
 size = 1689600
-sha256 = 1e241bf225a866bc8e0c84fa545f63f1653a7f10c4084bff529147a5538cd089
+sha256 = d3e8b31f3728f9328f8ff369e7ee2dac8a158059caff1cb9fe0025cce836489c
 parts = 1
 part_size = 26214400
-part_sha = 1e241bf225a866bc8e0c84fa545f63f1653a7f10c4084bff529147a5538cd089
+part_sha = d3e8b31f3728f9328f8ff369e7ee2dac8a158059caff1cb9fe0025cce836489c
 prx = GoldHEN/plugins/entrance.prx
 games = CUSA20317
 desc = Add-On Entrance
