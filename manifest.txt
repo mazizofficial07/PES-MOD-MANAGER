@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796098524
+time = 1796106699
 
 [handball]
 name = Handball
@@ -438,3 +438,17 @@ part_size = 26214400
 part_sha = e8705e6ffff3ce3ed068ff5b3f92608ecae2a552f3ee66014d0f698c1fad2942,3ed6b40444190488161f7bf95b8a48baf74b85ac1f3588f013406d04cc21755f,098c3ed060ecabd9869a6f3b028e17bfa6de97988a9139f4a1b7446f17e407d7,9875f2f2cfdbf2383652d9c269d26edb04fb3b0744cb0c23c98c9d74dfc7461b,0ab6ecd57e1a761685e54b286e4883f85f771db126ab0a9ad59188ce6dfaa3bc,4307d39f3e98c421bcde10a403d94ebc2bf2458f0fdbfb336327911d030f76ea,3f9b315f3729b14067bfd3f019d92b9342d1d12764f22a0de3c5dc47782fa0ae
 games = CUSA20317
 desc = Add-On Entrance
+
+[starting_year]
+name = Starting Year
+type = plugin
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/starting_year/starting_year_v1.tar
+size = 61440
+sha256 = 89c3a8563448600c4b051ad7d18927bb791f59b35e8de035350571b7041a9ee2
+parts = 1
+part_size = 26214400
+part_sha = 89c3a8563448600c4b051ad7d18927bb791f59b35e8de035350571b7041a9ee2
+prx = GoldHEN/plugins/starting_year.prx
+games = CUSA20317
+desc = Add-On Starting Year
