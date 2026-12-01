@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1796131353
+time = 1796131762
 
 [handball]
 name = Handball
@@ -464,4 +464,17 @@ parts = 1
 part_size = 26214400
 part_sha = 58dde967876897fb7e42fb0f91f6fb2dac8022d759e290465e066d404e9922c9
 games = CUSA20317
+desc = Add-On Scoreboard
+
+[tv_epl_sevent]
+name = Tv Epl Sevent
+type = data
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/tv_epl_sevent/tv_epl_sevent_v1.tar
+size = 42608640
+sha256 = 8aaeabc146ce8199a1f9ddc565efca08bb8c6a6916df51e9b6eacb1cc2e66d3c
+parts = 2
+part_size = 26214400
+part_sha = 29f486bf6fdebbb94f2e8e29306eca459b78db31c77b2220f503e4df4b359337,a7800bbb6fb52d0007ca924adeac33cb4d1250fff36f5101ebb00ff5901035d3
+games = CUSA18740
 desc = Add-On Scoreboard
