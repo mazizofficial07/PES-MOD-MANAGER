@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797432078
+time = 1797432597
 
 [handball]
 name = Handball
@@ -579,13 +579,13 @@ desc = Add-On Entrance
 [hypermotion]
 name = Hypermotion
 type = plugin
-version = 18
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/hypermotion/hypermotion_v18.tar
+version = 19
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/hypermotion/hypermotion_v19.tar
 size = 1843200
-sha256 = 2e45ef1a246d5d12a508614d2a57d10c903539c80dbb6a56655505c4e393419c
+sha256 = bb77c7feac77e10d8cd69a0e31561099da7fe7859914fc1ed236eaafbc714086
 parts = 1
 part_size = 26214400
-part_sha = 2e45ef1a246d5d12a508614d2a57d10c903539c80dbb6a56655505c4e393419c
+part_sha = bb77c7feac77e10d8cd69a0e31561099da7fe7859914fc1ed236eaafbc714086
 prx = GoldHEN/plugins/hypermotion.prx
 games = CUSA20317
 desc = Add-On Hypermotion
