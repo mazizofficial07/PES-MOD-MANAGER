@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797503680
+time = 1797512882
 
 [handball]
 name = Handball
@@ -603,15 +603,3 @@ part_sha = 11dd41d9e055e05a87555071ca91ca863ff6ba6510aa75cf453ef4c8bc7d5bdc,5274
 games = CUSA20317
 desc = Add-On POTM
 
-[var_offside]
-name = Var Offside
-type = data
-version = 3
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/var_offside/var_offside_v3.tar
-size = 10240
-sha256 = 2bf10f32f8fb4085b54a5649f53ce4304ab90e7ffe8dfd163395e36be35bf1a9
-parts = 1
-part_size = 26214400
-part_sha = 2bf10f32f8fb4085b54a5649f53ce4304ab90e7ffe8dfd163395e36be35bf1a9
-games = CUSA20317
-desc = Add-on Hypermotion
