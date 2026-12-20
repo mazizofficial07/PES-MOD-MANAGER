@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797774459
+time = 1797774492
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -391,3 +391,16 @@ prx = GoldHEN/plugins/handball.prx
 games = CUSA18740
 desc = Handball v3
 
+[starting_year_cusa18740]
+name = Starting Year (CUSA18740)
+type = plugin
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/starting_year/starting_year_v1.tar
+size = 61440
+sha256 = 89c3a8563448600c4b051ad7d18927bb791f59b35e8de035350571b7041a9ee2
+parts = 1
+part_size = 26214400
+part_sha = 89c3a8563448600c4b051ad7d18927bb791f59b35e8de035350571b7041a9ee2
+prx = GoldHEN/plugins/starting_year.prx
+games = CUSA18740
+desc = Add-On Starting Year
