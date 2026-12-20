@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797773647
+time = 1797773892
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -376,3 +376,17 @@ part_sha = 2e20da3c32f72668d97d87c660da04ee17db7626223891c4e28ee8c1af2af48b
 prx = GoldHEN/plugins/legend.prx
 games = CUSA20317
 desc = Add-On Legend
+
+[handball_sevent40]
+name = Handball Sevent
+type = plugin
+version = 6
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/handball/handball_v6.tar
+size = 143360
+sha256 = 3e00731e49e852a3123d670a9e21df93e51f6c8532b7ded5bd531b1c0df1a0e0
+parts = 1
+part_size = 26214400
+part_sha = 3e00731e49e852a3123d670a9e21df93e51f6c8532b7ded5bd531b1c0df1a0e0
+prx = GoldHEN/plugins/handball.prx
+games = CUSA18740
+desc = Handball v3
