@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797673897
+time = 1797740663
 
 [handball]
 name = Handball
@@ -602,3 +602,17 @@ part_size = 26214400
 part_sha = 11dd41d9e055e05a87555071ca91ca863ff6ba6510aa75cf453ef4c8bc7d5bdc,527470d22990ec293dbcd9a09341d47194c7c082c3fc35ff25e82b7037262d3f
 games = CUSA20317
 desc = Add-On POTM
+
+[legend]
+name = Legend
+type = plugin
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/legend/legend_v1.tar
+size = 61440
+sha256 = 2e20da3c32f72668d97d87c660da04ee17db7626223891c4e28ee8c1af2af48b
+parts = 1
+part_size = 26214400
+part_sha = 2e20da3c32f72668d97d87c660da04ee17db7626223891c4e28ee8c1af2af48b
+prx = GoldHEN/plugins/legend.prx
+games = CUSA20317
+desc = Add-On Legend
