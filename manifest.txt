@@ -6,7 +6,7 @@
 title = PES 2021 Mod Manager
 notice = Selamat datang! Tekan X untuk memasang mod.
 ; versi aplikasi minimal (naikkan bila PKG Mod Manager diperbarui)
-min_app = 1
+min_app = 2
 ; game yang bisa dipilih user: CUSA | nama
 game = CUSA20317 | eFootball PES 2021
 ; token yang dicabut ditambahkan otomatis oleh "mm_tool.py revoke"
@@ -27,11 +27,12 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797778459
+time = 1797779640
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
 revoked = JBXF364R
+staff = sevenpatch93 | bad7727f90027c99fcc472f3b2ce60a2b3bd49665c4c96eef7d7ccaa91c1c4cd | mod,token | 0
 
 [handball]
 name = Handball
