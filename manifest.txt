@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797774377
+time = 1797774387
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -376,20 +376,6 @@ part_sha = 2e20da3c32f72668d97d87c660da04ee17db7626223891c4e28ee8c1af2af48b
 prx = GoldHEN/plugins/legend.prx
 games = CUSA20317
 desc = Add-On Legend
-
-[stadium_server40]
-name = Stadium Server Sevent
-type = plugin
-version = 30
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/stadium_server/stadium_server_v30.tar
-size = 696320
-sha256 = da3dde3de9bf6eadf830490a45d3e53b1eab68d417d661ecbd633a99539d6c70
-parts = 1
-part_size = 26214400
-part_sha = da3dde3de9bf6eadf830490a45d3e53b1eab68d417d661ecbd633a99539d6c70
-prx = GoldHEN/plugins/stadium_server.prx
-games = CUSA18740
-desc = Add-On Stadium
 
 [entrance_sevent40]
 name = Entrance Sevent
