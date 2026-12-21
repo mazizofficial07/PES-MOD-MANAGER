@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797833442
+time = 1797833818
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -591,3 +591,17 @@ part_size = 26214400
 part_sha = c8a10f1f2d5c3cc60acf05aee9d7ee0d64eca1764543de9c215bb9525218a5f1
 games = CUSA18740
 desc = Add-On Scoreboard
+
+[add_on_stadium_cusa18740]
+name = Add On Stadium (eFootball PES 2021)
+type = data
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/add_on_stadium_cusa18740/add_on_stadium_cusa18740_v2.tar
+size = 227645440
+sha256 = ee242ad67314d80ef9f0d4135332d51f1fc9d196e0ef746a760cc13c217b730a
+local = 1
+parts = 9
+part_size = 26214400
+part_sha = 75d4fa3c47136d4dfc699d45e9834e9cefc4c69df978c0362049e536ee06056c,9932955e3ca24f92f67ca81aa98ced4960f01f71ac497b3eb6a12cc9f410dd78,1a42fabec4650e41209fa66e46ac6f4249268b451aeaedf7ca0d3296971be064,ab45a874aaa9b41942159ef34793237c575cae3208564b3fe762262f81fc5290,f9a1f62f6fd79292042917c3fe1cf6c1c5cd9757c6a9c96fc650abae8ab83541,319d1999e5bb2d71d111f254d37eca36fc7ed9f1fe2f20a8c4aadb690141f13b,41f21819680b13f7869fdf230365d746ac637a6af886aa713b173f2f959536e6,2a9eab33658d2691d7727e1cdf210f8ead37d9f723e9934c61965f10315b35da,19c9b002ca5ca327e713c5ba57aaa9d0cf1bc64f9eb9e8dec49e5bcb5daeba17
+games = CUSA18740
+desc = Add On Stadium
