@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797835424
+time = 1797835473
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -606,3 +606,18 @@ part_size = 26214400
 part_sha = 75d4fa3c47136d4dfc699d45e9834e9cefc4c69df978c0362049e536ee06056c,9932955e3ca24f92f67ca81aa98ced4960f01f71ac497b3eb6a12cc9f410dd78,1a42fabec4650e41209fa66e46ac6f4249268b451aeaedf7ca0d3296971be064,ab45a874aaa9b41942159ef34793237c575cae3208564b3fe762262f81fc5290,f9a1f62f6fd79292042917c3fe1cf6c1c5cd9757c6a9c96fc650abae8ab83541,319d1999e5bb2d71d111f254d37eca36fc7ed9f1fe2f20a8c4aadb690141f13b,41f21819680b13f7869fdf230365d746ac637a6af886aa713b173f2f959536e6,2a9eab33658d2691d7727e1cdf210f8ead37d9f723e9934c61965f10315b35da,19c9b002ca5ca327e713c5ba57aaa9d0cf1bc64f9eb9e8dec49e5bcb5daeba17
 games = CUSA18740
 desc = Add On Stadium
+
+[scoreboard_cusa18740]
+name = Scoreboard (eFootball PES 2021)
+type = data
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_cusa18740/scoreboard_cusa18740_v1.tar
+size = 329523200
+sha256 = 7aa7cee2f5751c4ab6eb58db1bf41c0529d249de801ff95195309dbb0b165fa0
+local = 1
+link = https://modsfire.com/hnNeu1Tje1I6twG
+parts = 13
+part_size = 26214400
+part_sha = aedf6af83964f081fd840bddd298e29ea93456ea3f54db3538ffcf7d96e69d63,00c9980dbe7a5c6dbfe124f457b7eab4e713025926d3e0849636cc50cdbc82fe,cc0188d5d5dcb5c55a2b3a12a4cbf52133117356bba72c5aced18bba840c2ee8,a34e9bc59d1de31f0301f76a27e1cfb571ee5514d03f5e03564123d507974ea2,13ac142f5d6e5f2197f9a9282c52650fae4d8b990fa41946c6c338aa2222a2d5,102eeeb5402a9e8179873dc03b25dd65730f41256dffec6866e5eae5d8e3f05a,49032f91b05388be16a675875c10d902ce9d05f1b50b79c9698a5bf5595522d5,bed58ee1f433c5a10b35ff8115cceacd6963af7e7ef71673b12bbb8bcbfd6406,d5f4cd3c97a45ab949e5b3cbf7564029ae8b12dfd0facb6b2f831d1231d63254,8326aed1a89cda043b825cfdbb4fb32c07dc92a064386bb2c71b7e941efac530,8231fa568e770c21e71fb18ceeff548ae10e2249e5e38d51ffc24008976efeac,a904007407086809a1fa8a70acc71ede9038f63a9ed31b386b0d8a7162338b75,cce87ed369d536f484d003d70dbd91ca7781af64bee07f72f0514ab13b20d91d
+games = CUSA18740
+desc = Scoreboard Lisensi
