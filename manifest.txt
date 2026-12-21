@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797830372
+time = 1797831064
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -500,3 +500,15 @@ prx = GoldHEN/plugins/entrance.prx
 games = CUSA18740
 desc = Add-On Entrance
 
+[potm_cusa18740]
+name = POTM (eFootball PES 2021)
+type = data
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/potm_cusa18740/potm_cusa18740_v1.tar
+size = 30771200
+sha256 = 8255a6d79b8bf2e97c594664a4bb4cfc75fc273e4c84d12dff6a0012773b765f
+parts = 2
+part_size = 26214400
+part_sha = 8563def8bfe4b6c3e14b91d34a7a617d0aba4282ed829a37749f801d108ad595,527470d22990ec293dbcd9a09341d47194c7c082c3fc35ff25e82b7037262d3f
+games = CUSA18740
+desc = Add-On POTM
