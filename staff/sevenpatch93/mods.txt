@@ -1,0 +1,15 @@
+[staff]
+name = sevenpatch93
+time = 1797834357
+
+[7_s23]
+name = 7-S23
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/7_s23/7_s23_v1.tar
+size = 85329920
+sha256 = 968d151f18cdb3a15438b80cbaaec5974354544f6acf37456d4b696d677911fb
+parts = 4
+part_size = 26214400
+part_sha = d623bcb6f00d6d53518d2b3f90de8f3fd2bd6ca66598cb5c475403f329932376,a233bab1a1e10c94c545442f6be5439dff336b4ed8497d97d288dcc5e12495a0,c8411c44bba4478b5ddef0aecdc148cf50583a8a16c02ab6ea743f5992669d84,4a14d2b3eba78bfa76b6ebd398cc1093b90bba0fdcce4e77d0236316b44342c1
+games = CUSA18740
