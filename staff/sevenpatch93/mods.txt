@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1797947729
+time = 1797947800
 
 [7_s23]
 name = 7-S23
@@ -50,4 +50,17 @@ sha256 = 49c94a7f0a4de49f2be6d70e3a65e6a33d9ec3b6153170402123098d9f0062e8
 parts = 4
 part_size = 26214400
 part_sha = 21f78987df4f84ffd3134b7d36484f3c12e1701e206563525c8700e5f709503f,f3c53affd9c56bc591e87cf58d23c8d9af15969dcdd2dd5ab50ffa7103ba69ee,383cf2fa177e2886bcade9a1943d065076f47683085b918d462afc9163910bcd,d7e48216c2117b8c1885d1a113d38606ad062fcd85426a6d44bcfa1329b54b66
+games = CUSA18740
+
+[14]
+name = 14
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/14/14_v1.tar
+size = 49100800
+sha256 = c9c4c6aed5096cb7c7c0b0b8fbfe9a8f332fd3d1e6180ae6846efa0629743376
+local = 1
+parts = 2
+part_size = 26214400
+part_sha = 233177e16371b2c5a8be73a75a95fa093d099ce034d4ed001cf99e6ac3bd100b,df9a7b303ca2ce128580f74d755a6dc6655ce1500cdd8ac210b56969c12a3c81
 games = CUSA18740
