@@ -27,13 +27,14 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1797910493
+time = 1798026955
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
 revoked = JBXF364R
 staff = sevenpatch93 | bad7727f90027c99fcc472f3b2ce60a2b3bd49665c4c96eef7d7ccaa91c1c4cd | mod,token | 0
 game = CUSA18740 | eFootball PES 2021
+game = CUSA18704 | eFootball PES 2021
 
 [handball]
 name = Handball
