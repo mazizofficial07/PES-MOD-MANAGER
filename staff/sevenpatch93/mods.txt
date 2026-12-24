@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798098741
+time = 1798098814
 
 [10]
 name = 10
@@ -149,4 +149,16 @@ sha256 = 47687573284eeee0cd97fffec5d96a5b6f6a3ef37952e88298a25ef8820ff7dd
 parts = 4
 part_size = 26214400
 part_sha = 8856fbf0b86706ab7beb3ac7273d64bd9359af74c6ba4bada5bbc310718f0c65,9244dc142b0bc7782859714ea4d8841da3c4e60babe9ad3b154aab9f8059e37a,36ed39233e532117f07001bb3fd6ce17aa1a45efb6fe2b883b28b676de3bf072,6c4bcf729d10980f2c9e4440240773ae623b64a2336dec60db3d1629b9ef8aad
+games = CUSA18740
+
+[keratonafif]
+name = keratonAfif
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/keratonafif/keratonafif_v1.tar
+size = 97525760
+sha256 = 3e70e940885b696ffc0c7c1f5e8d5f26a5fe98954eceab483841ea59a119575b
+parts = 4
+part_size = 26214400
+part_sha = 15d9bf1c98e990c25f28d959756cea6304f1b64d8161a14f9044f4e9331bbe74,01ed26168c89ebd504a1fbb78b35488ab547d780670dfab2e4cf4bbb3b252e5b,7d20fbc399e2fad93e05fe55d8ca5e49d1f6d41ed02d5260752b90464ecc4f42,21f99d11b1fded0b9325a5ac4b5afbd3bdfc56bd4ad8f89629a1a1623e906a2e
 games = CUSA18740
