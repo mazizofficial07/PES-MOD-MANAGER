@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798099222
+time = 1798099559
 
 [10]
 name = 10
@@ -173,4 +173,16 @@ sha256 = 6ddbf60155104dee0ac81f5fdbc43cc544dc3691ba8c22837c35c797a5bec814
 parts = 4
 part_size = 26214400
 part_sha = bd2253591b91e9f0a281bf4ddf0d709e6a106f2b2de478e3f57327f9956c8d6b,ffae4f9511a4ccd8ec598fe479d73e285cb58411f8b87a10a51d18029eac9db0,942be0a0a97001fd6d519ce3e1e2e6e3cd6869822e0f3e11484c5cac5f59fc51,a2ffeffe5cfa634466c7c8e3666a8223c9f9decbaa8b91af5622ff35dddc619f
+games = CUSA18740
+
+[rgaming]
+name = Rgaming
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/rgaming/rgaming_v1.tar
+size = 97536000
+sha256 = eeb7e44eac9660fae26a11f483e3077f1e0258a0fad10c4037e117f8ea323604
+parts = 4
+part_size = 26214400
+part_sha = c51741f1270fa814a72338b9aa570661e6310d7dcc2ae2f66de0faf7e9db230a,82fe6274eb8838f9df497a2673f7b0ed4073d9a69d1437eaaabf873adbcb4264,36ed39233e532117f07001bb3fd6ce17aa1a45efb6fe2b883b28b676de3bf072,81d929849ce054cee9a664a1ae98260a6b0b60e257807c17dfae066d897430e5
 games = CUSA18740
