@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798120116
+time = 1798121226
 
 [arsakhagame]
 name = ArsakhaGame
@@ -200,11 +200,11 @@ part_sha = 8070e96b7cb89a224279bce1c050b1dd25d811725797ef77a701545beee1c005,bb8c
 [addonentrance]
 name = AddOnentrance
 type = mod
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/addonentrance/addonentrance_v1.tar
-size = 49100800
-sha256 = b9e57cfb1b6cfc85a1114c7005c47651f7ae0a6fd61cd64ce6fcbb421da45367
-parts = 2
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/addonentrance/addonentrance_v2.tar
+size = 157982720
+sha256 = 8451a6eaa0092c5b8059dd07b83778cd00a0a8819df29c754ccb311d5723d0d7
+parts = 7
 part_size = 26214400
-part_sha = 140d9e51528b6273e81fad8a6f3eac7bef6da9b95bf4dfceb3cfce11f8d70956,df9a7b303ca2ce128580f74d755a6dc6655ce1500cdd8ac210b56969c12a3c81
+part_sha = 40ef90c387f1cd1f08e1ae4686e871979e12f6034659887f18d353675b0bf64d,b77a54741a58c46f6eb82af2b06df0876d2d6feb7154af7fc096e427e6e6d99e,27b9bf0c25bc312ddc31f0b486944766c682d6e8f34db1fa4e59a2a795ab91a8,077cc51c411d0789a05f5505edba75aa532e6678e3a3a7b5cd2486add5a78a5d,298bb14afd335d5bd52712aba9d5a260d39c6a926bffdf5dbd3cea7942808180,9a41c8a29921aee9f4cd49eb940f8a26ea8b280b3e6b2ccdc75cf8b346b89ac5,f8a003b77ef76e8b7ffe14a5f3cc136dd6926277d72910802712b0e3fa897ab8
 games = CUSA18740
