@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798095377
+time = 1798095424
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1039,3 +1039,15 @@ part_size = 26214400
 part_sha = 0ca24e8a5a317c4405aab4ce605a0babaea6efde7147e122d853b95ca141ab3a
 games = CUSA20317
 desc = Add-On Database
+
+[new_database_3]
+name = New Database 3
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/new_database_3/new_database_3_v1.tar
+size = 18995200
+sha256 = 3994bcef0b5acca2ded2296dc5565d2496d07e5e5afcc3d9ddf88e8316f31c6c
+parts = 1
+part_size = 26214400
+part_sha = 3994bcef0b5acca2ded2296dc5565d2496d07e5e5afcc3d9ddf88e8316f31c6c
+games = CUSA20317
