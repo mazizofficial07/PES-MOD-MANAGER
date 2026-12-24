@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798095864
+time = 1798095963
 
 [10]
 name = 10
@@ -101,4 +101,16 @@ sha256 = 50a90ecbb76e4b35718280010d2ff43c8d746a15ed5d570fe6b2182558082446
 parts = 4
 part_size = 26214400
 part_sha = ae94052277e60c6c4e3b7cd573e8e31362d266a82cedba994849010dd1938c8f,029e74d8e0bc8e9bebdb04ec775b1157047b950fc858c290a714017f4fbe9897,f8c259b6029818c06a878eeda13ea064471fa02664267313560ee715fe55cc3a,42b2ffe47b84883547eff31adb4173b88a7b46832bf90b286800dd91b4a7a39c
+games = CUSA18740
+
+[ghaziroom]
+name = ghaziRoom
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/ghaziroom/ghaziroom_v1.tar
+size = 97576960
+sha256 = 57caa1829ab41bb7ee242166d5a8623186deb12001c3b18f444421c505e91b71
+parts = 4
+part_size = 26214400
+part_sha = 5ca99518e68ab3ad0d0ea6cf28a28b7b8b87dd4f691760216ad75af0815940f0,02f77eb1fb610960fa95fcbb8638daf81e2439aaaf034a2dfa344e6aebd4734a,96478d763edc0b99920f98f7d2d574578036e133fdf2b8df49bd8c632a2a38af,9a9f0d7f75ea7ff745044fe616b40800b7df8f9e1c0a3b725d7aa6e330f42c03
 games = CUSA18740
