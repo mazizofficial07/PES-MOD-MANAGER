@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798095963
+time = 1798096627
 
 [10]
 name = 10
@@ -113,4 +113,16 @@ sha256 = 57caa1829ab41bb7ee242166d5a8623186deb12001c3b18f444421c505e91b71
 parts = 4
 part_size = 26214400
 part_sha = 5ca99518e68ab3ad0d0ea6cf28a28b7b8b87dd4f691760216ad75af0815940f0,02f77eb1fb610960fa95fcbb8638daf81e2439aaaf034a2dfa344e6aebd4734a,96478d763edc0b99920f98f7d2d574578036e133fdf2b8df49bd8c632a2a38af,9a9f0d7f75ea7ff745044fe616b40800b7df8f9e1c0a3b725d7aa6e330f42c03
+games = CUSA18740
+
+[hendritampan]
+name = Hendritampan
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/hendritampan/hendritampan_v1.tar
+size = 97628160
+sha256 = 613a2931389032084a438b730d1c64595665599cc21a71a35fb921ef0b1f2ab0
+parts = 4
+part_size = 26214400
+part_sha = 617d5c9ef90aa201a4fd179e332d563fe6b8eb06e725aa6f7d942df5232c3c72,e3e018b5bb9f10fa2cb5bf12bff63ea22ce2d306e52d1127f5616df25c293334,6aa67f566961bb91fd5a1edcfc4d99558cf01ddb27159b71eb00f76802c30aab,892518e7746258cb122434c070e62a999a82588b7eaa32a423c2fac9013a34d8
 games = CUSA18740
