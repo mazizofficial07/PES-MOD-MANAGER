@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798098814
+time = 1798099222
 
 [10]
 name = 10
@@ -161,4 +161,16 @@ sha256 = 3e70e940885b696ffc0c7c1f5e8d5f26a5fe98954eceab483841ea59a119575b
 parts = 4
 part_size = 26214400
 part_sha = 15d9bf1c98e990c25f28d959756cea6304f1b64d8161a14f9044f4e9331bbe74,01ed26168c89ebd504a1fbb78b35488ab547d780670dfab2e4cf4bbb3b252e5b,7d20fbc399e2fad93e05fe55d8ca5e49d1f6d41ed02d5260752b90464ecc4f42,21f99d11b1fded0b9325a5ac4b5afbd3bdfc56bd4ad8f89629a1a1623e906a2e
+games = CUSA18740
+
+[rbmgames]
+name = RBMgames
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/rbmgames/rbmgames_v1.tar
+size = 97556480
+sha256 = 6ddbf60155104dee0ac81f5fdbc43cc544dc3691ba8c22837c35c797a5bec814
+parts = 4
+part_size = 26214400
+part_sha = bd2253591b91e9f0a281bf4ddf0d709e6a106f2b2de478e3f57327f9956c8d6b,ffae4f9511a4ccd8ec598fe479d73e285cb58411f8b87a10a51d18029eac9db0,942be0a0a97001fd6d519ce3e1e2e6e3cd6869822e0f3e11484c5cac5f59fc51,a2ffeffe5cfa634466c7c8e3666a8223c9f9decbaa8b91af5622ff35dddc619f
 games = CUSA18740
