@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798088500
+time = 1798089021
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -149,18 +149,17 @@ games = CUSA20317
 desc = Add-On Miniface
 
 [logo]
-name = Logo
-type = data
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/logo/logo_v1.tar
-size = 128174080
-sha256 = 43dc51dccb5023ae15050686470903ac6c3bea46a9984a6f88ebd00aa60d4022
-local = 1
-parts = 5
+name = New Emblems
+type = mod
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/logo/logo_v2.tar
+size = 6656000
+sha256 = 4a459ac2ca081bf633f1700e54543d6f191fdf289385ef1cde78b5530e5e8d48
+parts = 1
 part_size = 26214400
-part_sha = f4ad4681da92af42e8b037c47a7332cd92583c827b181c55e51e4093e4ccef7a,82e03f6e642267121580a4931d12123abfc7f85d94ed9a40dc9157584337414b,52e8f82e6da9463358b238a52aacf51249e17d2288416108ab8251637c27a57d,2625060b97b9292b785cdba0ff8282a4a68ea58f0b4d04b85e6bc24104c038d2,ad7fb29540faddd829776909b0962b135675ef7a119b7eaec4f1436b97b48e77
+part_sha = 4a459ac2ca081bf633f1700e54543d6f191fdf289385ef1cde78b5530e5e8d48
 games = CUSA20317
-desc = Add-On Logo
+desc = Add-On Emblems
 
 [entrance]
 name = Entrance
