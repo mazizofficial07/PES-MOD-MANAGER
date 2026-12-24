@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798095556
+time = 1798095864
 
 [10]
 name = 10
@@ -89,4 +89,16 @@ sha256 = fe49b71d78bbb59e64b2748910a9a42bccc0f066b0b128a70fba1a3fd5727898
 parts = 4
 part_size = 26214400
 part_sha = 9619f587c5195e1fc1348f5b2bab7a64a52f44c2e01cf9d96a4c1cc8acea6efa,55f6af7edd54992bb66fa3e38f40127f575ff4e7cba033eb71b4cb1732c3c46f,65bfc88b7e89df750d287cef354eb77fd4415911e0826328b5cfdcf87b322537,2395dcc40afbecba26aad045293cf1e7705f3f296d18e0dfbcbd4dfcf7657bd1
+games = CUSA18740
+
+[dgamestation]
+name = Dgamestation
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/dgamestation/dgamestation_v1.tar
+size = 97536000
+sha256 = 50a90ecbb76e4b35718280010d2ff43c8d746a15ed5d570fe6b2182558082446
+parts = 4
+part_size = 26214400
+part_sha = ae94052277e60c6c4e3b7cd573e8e31362d266a82cedba994849010dd1938c8f,029e74d8e0bc8e9bebdb04ec775b1157047b950fc858c290a714017f4fbe9897,f8c259b6029818c06a878eeda13ea064471fa02664267313560ee715fe55cc3a,42b2ffe47b84883547eff31adb4173b88a7b46832bf90b286800dd91b4a7a39c
 games = CUSA18740
