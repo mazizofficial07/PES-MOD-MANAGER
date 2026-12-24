@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798097688
+time = 1798098741
 
 [10]
 name = 10
@@ -137,4 +137,16 @@ sha256 = 1c7d5dd4570fd484b27cdb2414f28ae9f9738e340fe07bc916f409e13fcdf7eb
 parts = 4
 part_size = 26214400
 part_sha = e46ea0ae32e1ac1ea234fd02035b0076ebb910d08688111b2d15944ff2cfa97b,d5077b3cd5e8805e1d0fce6a61e1ce978ead101e35abd7984a268a27ee5510f5,0cbe10b2255e3f006dea36acdd1cd974349e73da1281b1d670308859efa64189,94ead3dab883bdebea196c6d8936cabc5d77a2162236b070905762af8f008acd
+games = CUSA18740
+
+[kagumigames]
+name = kagumigames
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/kagumigames/kagumigames_v1.tar
+size = 97536000
+sha256 = 47687573284eeee0cd97fffec5d96a5b6f6a3ef37952e88298a25ef8820ff7dd
+parts = 4
+part_size = 26214400
+part_sha = 8856fbf0b86706ab7beb3ac7273d64bd9359af74c6ba4bada5bbc310718f0c65,9244dc142b0bc7782859714ea4d8841da3c4e60babe9ad3b154aab9f8059e37a,36ed39233e532117f07001bb3fd6ce17aa1a45efb6fe2b883b28b676de3bf072,6c4bcf729d10980f2c9e4440240773ae623b64a2336dec60db3d1629b9ef8aad
 games = CUSA18740
