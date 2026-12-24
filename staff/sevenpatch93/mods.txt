@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798099559
+time = 1798100260
 
 [10]
 name = 10
@@ -185,4 +185,16 @@ sha256 = eeb7e44eac9660fae26a11f483e3077f1e0258a0fad10c4037e117f8ea323604
 parts = 4
 part_size = 26214400
 part_sha = c51741f1270fa814a72338b9aa570661e6310d7dcc2ae2f66de0faf7e9db230a,82fe6274eb8838f9df497a2673f7b0ed4073d9a69d1437eaaabf873adbcb4264,36ed39233e532117f07001bb3fd6ce17aa1a45efb6fe2b883b28b676de3bf072,81d929849ce054cee9a664a1ae98260a6b0b60e257807c17dfae066d897430e5
+games = CUSA18740
+
+[warninggames]
+name = WarningGames
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/warninggames/warninggames_v1.tar
+size = 97587200
+sha256 = 6b31506beb15e28a02ae4c1bc0b81e9161e584b2be0974bc23ca344185c0850c
+parts = 4
+part_size = 26214400
+part_sha = 49c1cfb48472f770f317db1aa80be0c2023226aa460a7d9dceca55182584bec3,2b4491a4cee8383284698077906c2c2733d651fe37436ad1e2cdb29467199a01,9411e0959124f0f54920c5179421f99e1260ae8f53be0f70af5f105e88026ca3,96d800d595e8732480d31dc6995fa5d23696507047024d0796cbea1c2deb8272
 games = CUSA18740
