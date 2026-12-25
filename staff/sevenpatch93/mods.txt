@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798166610
+time = 1798167309
 
 [arsakhagame]
 name = ArsakhaGame
@@ -219,4 +219,16 @@ sha256 = abd01b00aae1672c6218c37ee48c07fa67c84a3d2d04919de81f331ea87f580e
 parts = 4
 part_size = 26214400
 part_sha = 69b6397311e7dde14b479ec27724c5f26d95749fcb7fba7c5cec72c76883aba0,cd77271ed4da6a76084579e7e267e55d314b72c303be54dbfd52a95d663208ef,ccd9ffafe0c849b64f0027009dc8cc7fbe1527bc6e6eb1eeb504fae80a471d37,9e21c2b094a53bc98c161cf3d8f5f9a05041f9ff6664e070b5a90df5d6006986
+games = CUSA18704
+
+[ahonk_ps]
+name = ahonk_ps
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/ahonk_ps/ahonk_ps_v1.tar
+size = 97576960
+sha256 = a8c94f40e3c84b4c670c9ec5561cdfd5d9064c3718bb6c03ecb66af998e6caa3
+parts = 4
+part_size = 26214400
+part_sha = 9658f1814d315fb0557f7abf33f58b9d828aebffb686d16c56db58baeae11088,573793e37380506085b5cf5399513ad3e6cd4b7a7d3f52a863b78a8625d3a605,a4cc0ffbee439e4197b1be35c31b885e8f4e753efbab448ac6c0be0e96a98e69,2d53bdc4ac0e4f213393a251e2e9e8548f19e29b386d8b85c1725d60363befc4
 games = CUSA18704
