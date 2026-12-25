@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167309
+time = 1798167371
 
 [arsakhagame]
 name = ArsakhaGame
@@ -231,4 +231,16 @@ sha256 = a8c94f40e3c84b4c670c9ec5561cdfd5d9064c3718bb6c03ecb66af998e6caa3
 parts = 4
 part_size = 26214400
 part_sha = 9658f1814d315fb0557f7abf33f58b9d828aebffb686d16c56db58baeae11088,573793e37380506085b5cf5399513ad3e6cd4b7a7d3f52a863b78a8625d3a605,a4cc0ffbee439e4197b1be35c31b885e8f4e753efbab448ac6c0be0e96a98e69,2d53bdc4ac0e4f213393a251e2e9e8548f19e29b386d8b85c1725d60363befc4
+games = CUSA18704
+
+[black_dragon]
+name = black_dragon
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/black_dragon/black_dragon_v1.tar
+size = 97628160
+sha256 = ebf7b56ad848f0a3686b55f951faad4782b62f0e24f2ebeccc156686f4e8ff4d
+parts = 4
+part_size = 26214400
+part_sha = 54e176e8f901ffc2bec204e0e1e1f6955c7f39735f5f43ff7b85a0c464075064,b08b708775044391e98550f6c4e2e94705cfdeb8b3a264f56309208ef058ea1a,ccd9ffafe0c849b64f0027009dc8cc7fbe1527bc6e6eb1eeb504fae80a471d37,6495fbe96ec6081b0290154ecb153f084d816027c3f47a016a07b6e3cb3bf9f1
 games = CUSA18704
