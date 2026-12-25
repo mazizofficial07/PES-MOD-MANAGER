@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798121226
+time = 1798166610
 
 [arsakhagame]
 name = ArsakhaGame
@@ -208,3 +208,15 @@ parts = 7
 part_size = 26214400
 part_sha = 40ef90c387f1cd1f08e1ae4686e871979e12f6034659887f18d353675b0bf64d,b77a54741a58c46f6eb82af2b06df0876d2d6feb7154af7fc096e427e6e6d99e,27b9bf0c25bc312ddc31f0b486944766c682d6e8f34db1fa4e59a2a795ab91a8,077cc51c411d0789a05f5505edba75aa532e6678e3a3a7b5cd2486add5a78a5d,298bb14afd335d5bd52712aba9d5a260d39c6a926bffdf5dbd3cea7942808180,9a41c8a29921aee9f4cd49eb940f8a26ea8b280b3e6b2ccdc75cf8b346b89ac5,f8a003b77ef76e8b7ffe14a5f3cc136dd6926277d72910802712b0e3fa897ab8
 games = CUSA18740
+
+[ab_games]
+name = AB_GAMES
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/ab_games/ab_games_v1.tar
+size = 97628160
+sha256 = abd01b00aae1672c6218c37ee48c07fa67c84a3d2d04919de81f331ea87f580e
+parts = 4
+part_size = 26214400
+part_sha = 69b6397311e7dde14b479ec27724c5f26d95749fcb7fba7c5cec72c76883aba0,cd77271ed4da6a76084579e7e267e55d314b72c303be54dbfd52a95d663208ef,ccd9ffafe0c849b64f0027009dc8cc7fbe1527bc6e6eb1eeb504fae80a471d37,9e21c2b094a53bc98c161cf3d8f5f9a05041f9ff6664e070b5a90df5d6006986
+games = CUSA18704
