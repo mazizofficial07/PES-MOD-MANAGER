@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167371
+time = 1798167455
 
 [arsakhagame]
 name = ArsakhaGame
@@ -243,4 +243,16 @@ sha256 = ebf7b56ad848f0a3686b55f951faad4782b62f0e24f2ebeccc156686f4e8ff4d
 parts = 4
 part_size = 26214400
 part_sha = 54e176e8f901ffc2bec204e0e1e1f6955c7f39735f5f43ff7b85a0c464075064,b08b708775044391e98550f6c4e2e94705cfdeb8b3a264f56309208ef058ea1a,ccd9ffafe0c849b64f0027009dc8cc7fbe1527bc6e6eb1eeb504fae80a471d37,6495fbe96ec6081b0290154ecb153f084d816027c3f47a016a07b6e3cb3bf9f1
+games = CUSA18704
+
+[el_gaming]
+name = El_gaming
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/el_gaming/el_gaming_v1.tar
+size = 97536000
+sha256 = 5e3f14734c2e279f3e9cb3ce7e3b7b49593aa886c780561e723b82257a0bdd2a
+parts = 4
+part_size = 26214400
+part_sha = 21f6a3c154ac3e722f9a5a043466d2c0a0e3937424f771acf0914d6feb7a4acf,18f6e5fb49ef04bb4981ac60d7a2fb77b7736d426d85464495ae3f0824d53551,4893b9793ac3d652a40c1b073563eae771df3a831111af64e5a17f250f16cf37,e69eada1822cb9d0a00e65614022701dc7681520a4894232bc4118040e499511
 games = CUSA18704
