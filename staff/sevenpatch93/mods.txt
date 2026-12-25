@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167730
+time = 1798167882
 
 [arsakhagame]
 name = ArsakhaGame
@@ -291,4 +291,16 @@ sha256 = c0e29a07509c6d58aad42e4bc9391a29052833ab7cc6b35662217ebd392d1139
 parts = 4
 part_size = 26214400
 part_sha = f99f3f6efc480e5b375fd2917fa4e2da8bda63573cb024e125cea3afe054aea2,b039bc23d9f2c223500e57342797f3da4b7bfd28c1e5b05c9ab9e6b551771ef6,5457430aacd76db425d1bfd344f18317a5f5cf8787f7585f64ca3b01dcc69c2e,d0633adfd58a3d474846cf6c869b593ee8a834d2e087ebd0f892943caea805e2
+games = CUSA18704
+
+[hindam_aji]
+name = Hindam_aji
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/hindam_aji/hindam_aji_v1.tar
+size = 97556480
+sha256 = ebcdd316e919c43aae88022924b9b5f838278f527390e9c7fc1380bebf96dbff
+parts = 4
+part_size = 26214400
+part_sha = 606e6472f3f75813fb43ad3d7627e91503b3de36c1498fd3b1d3ae06fc3f1483,c99edba718fbe23938208550cbb034cb2e4cb493be834344cb2d51012bb6db9f,f58aca9e286c1f5d75ca9115c870c7c0226bf4c7d159815410b30896ddca7eb9,cd7ae6ea9c94459da677557529f2c4ea857f1f4696047d1b184906e8373ad388
 games = CUSA18704
