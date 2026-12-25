@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167950
+time = 1798168013
 
 [arsakhagame]
 name = ArsakhaGame
@@ -315,4 +315,16 @@ sha256 = 1ab49627b9bee99d5b47c766ac7be193cae19f4f7a7cb887db3658b815526580
 parts = 4
 part_size = 26214400
 part_sha = a3e5f9dcb9503ac1836dd0cb8a3589b876a39b2ec0e49a095c883d0f8e74bd11,9de9c50382c3d1f8fd0816088b77cfd1790ab3a81994ad5d2fe4233a5c926f8f,9ddf6f9bc4ebcabc0bf7064c71986164c45bde3ca77d1df86908789eed16fb1d,3cb4eee7bb4604177187f24cf2f0a3556e27c25f54c3aadefec97db5a553293c
+games = CUSA18704
+
+[icha_games]
+name = Icha_games
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/icha_games/icha_games_v1.tar
+size = 97669120
+sha256 = 5ae925722a334a1a884f335f14bcb0a4751bbeaf0e41385f970fb2135d8c2c63
+parts = 4
+part_size = 26214400
+part_sha = 52d9b94946daf02028ca851a642122a0ed4bff9d701e05e784b79ff64f9d9438,e428ec09120d54a75dffc83b80bc7d1f04978e57b8035913cc09c766cdaa2f00,6af8edc678dfcd7f6522e3a6c0a0e03839569e99a36dee13afa42012aded4a40,50d2be719a07821d75e0d577ec1bac58885099ce2453455eb5f8820db7a50cfa
 games = CUSA18704
