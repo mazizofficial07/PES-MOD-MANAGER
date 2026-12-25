@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167638
+time = 1798167730
 
 [arsakhagame]
 name = ArsakhaGame
@@ -279,4 +279,16 @@ sha256 = b1afc7151274d5a695fe1c330e7e91dd09b5d3eb2b42d429add652750c55f75d
 parts = 4
 part_size = 26214400
 part_sha = 581a0ce5732021a1925c41d039e375cb7bb377c1e5bb59b5937798039ca42838,2eabefd6618a440491be2c68bd94bdb01665368c9feab6a95f4b4c55e8078750,1ec676987a92769732b207c758ca0f236e4fab29efb963a77a185b0ee071ca60,2c9716165f21fba3ba63e10984407a010d513b98f0a6d1dfc9f37c4a3bb529cf
+games = CUSA18704
+
+[gus_feer]
+name = Gus_feer
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/gus_feer/gus_feer_v1.tar
+size = 97546240
+sha256 = c0e29a07509c6d58aad42e4bc9391a29052833ab7cc6b35662217ebd392d1139
+parts = 4
+part_size = 26214400
+part_sha = f99f3f6efc480e5b375fd2917fa4e2da8bda63573cb024e125cea3afe054aea2,b039bc23d9f2c223500e57342797f3da4b7bfd28c1e5b05c9ab9e6b551771ef6,5457430aacd76db425d1bfd344f18317a5f5cf8787f7585f64ca3b01dcc69c2e,d0633adfd58a3d474846cf6c869b593ee8a834d2e087ebd0f892943caea805e2
 games = CUSA18704
