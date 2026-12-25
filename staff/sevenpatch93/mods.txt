@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798167455
+time = 1798167539
 
 [arsakhagame]
 name = ArsakhaGame
@@ -255,4 +255,16 @@ sha256 = 5e3f14734c2e279f3e9cb3ce7e3b7b49593aa886c780561e723b82257a0bdd2a
 parts = 4
 part_size = 26214400
 part_sha = 21f6a3c154ac3e722f9a5a043466d2c0a0e3937424f771acf0914d6feb7a4acf,18f6e5fb49ef04bb4981ac60d7a2fb77b7736d426d85464495ae3f0824d53551,4893b9793ac3d652a40c1b073563eae771df3a831111af64e5a17f250f16cf37,e69eada1822cb9d0a00e65614022701dc7681520a4894232bc4118040e499511
+games = CUSA18704
+
+[febri_games]
+name = Febri_games
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/febri_games/febri_games_v1.tar
+size = 97505280
+sha256 = 4a0818263862419751486d2fb0c1de65462af3a91104573d2c5458241ac290bf
+parts = 4
+part_size = 26214400
+part_sha = c2c0ca403b936d4bfb0df4e925267d5ec97d7068a9259f70173cffe0e6238d26,a57cd7e93e8b8cd6b02765b259913356c9b568223b53e1716651a70b9f6cd7a9,b63c597a0564b37117dccf775c8ae96bf2fe7d189d8ba287650f45d21ff07cc1,b022357fb19bd0395764ab007db715542adbdadfe7e959ed831a4b5c17279db3
 games = CUSA18704
