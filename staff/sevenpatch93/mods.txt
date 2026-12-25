@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798168013
+time = 1798168115
 
 [arsakhagame]
 name = ArsakhaGame
@@ -327,4 +327,16 @@ sha256 = 5ae925722a334a1a884f335f14bcb0a4751bbeaf0e41385f970fb2135d8c2c63
 parts = 4
 part_size = 26214400
 part_sha = 52d9b94946daf02028ca851a642122a0ed4bff9d701e05e784b79ff64f9d9438,e428ec09120d54a75dffc83b80bc7d1f04978e57b8035913cc09c766cdaa2f00,6af8edc678dfcd7f6522e3a6c0a0e03839569e99a36dee13afa42012aded4a40,50d2be719a07821d75e0d577ec1bac58885099ce2453455eb5f8820db7a50cfa
+games = CUSA18704
+
+[mbg_playbox]
+name = Mbg_playbox
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/mbg_playbox/mbg_playbox_v1.tar
+size = 97566720
+sha256 = 345c67c89c652b6d187bc4074f0710a8b3d5b100f24fce7e22787f873969fa1b
+parts = 4
+part_size = 26214400
+part_sha = f4e588c8b41932e85b2dd6923475d9f49537f067286c94754ebd1fb800e67cec,c68175e78eea297cc13b5eef0d6f70541b9d6b15ca4d030df3cee9c3fe8b0420,784cb882e794270ee3bb782d0ac08cfaf0d0daf173c3820073708c6639eaa313,4e2e11bf0d99fdec349fec8fdcf4a8c966a1d16ee150c744e8f60e800ed532ef
 games = CUSA18704
