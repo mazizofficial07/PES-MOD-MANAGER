@@ -1,6 +1,6 @@
 [staff]
 name = sevenpatch93
-time = 1798168115
+time = 1798168179
 
 [arsakhagame]
 name = ArsakhaGame
@@ -339,4 +339,16 @@ sha256 = 345c67c89c652b6d187bc4074f0710a8b3d5b100f24fce7e22787f873969fa1b
 parts = 4
 part_size = 26214400
 part_sha = f4e588c8b41932e85b2dd6923475d9f49537f067286c94754ebd1fb800e67cec,c68175e78eea297cc13b5eef0d6f70541b9d6b15ca4d030df3cee9c3fe8b0420,784cb882e794270ee3bb782d0ac08cfaf0d0daf173c3820073708c6639eaa313,4e2e11bf0d99fdec349fec8fdcf4a8c966a1d16ee150c744e8f60e800ed532ef
+games = CUSA18704
+
+[rendi_setiawan]
+name = Rendi_setiawan
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/rendi_setiawan/rendi_setiawan_v1.tar
+size = 97576960
+sha256 = 418eab42c348916477643984145ed8cc00ff4ce9ce766c5ede7ef4dd681cadaf
+parts = 4
+part_size = 26214400
+part_sha = cf0fe28c94727644adb577421ef4de0ae64111cd35bfbf4981dc8f3ef6f6fd12,4cd0422fb5e99fe4cd0a07ecba7427725693adb0f1ca908a5b6409fd4101131b,96478d763edc0b99920f98f7d2d574578036e133fdf2b8df49bd8c632a2a38af,12b007611f971f41c4322f93839ef299b13d74a786d2e88d82cf1e51bfad7fb4
 games = CUSA18704
