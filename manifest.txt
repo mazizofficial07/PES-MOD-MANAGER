@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798287225
+time = 1798287272
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -725,13 +725,13 @@ desc = Add-On Scoreboard
 [setpiece]
 name = Setpiece
 type = plugin
-version = 3
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/setpiece/setpiece_v3.tar
+version = 4
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/setpiece/setpiece_v4.tar
 size = 81920
-sha256 = 421e01035a3dbe55b0dbf8ec3751e391b901e801f9b91b967677c5ecf50018a1
+sha256 = 3e5ab12f80fc9793e818f11152b4c8f84213b4a41710cf5738b09e61c868a1be
 parts = 1
 part_size = 26214400
-part_sha = 421e01035a3dbe55b0dbf8ec3751e391b901e801f9b91b967677c5ecf50018a1
+part_sha = 3e5ab12f80fc9793e818f11152b4c8f84213b4a41710cf5738b09e61c868a1be
 prx = GoldHEN/plugins/setpiece.prx
 games = CUSA20317
 desc = Add-On Set Piece Intro Spray
