@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798260841
+time = 1798262631
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1010,3 +1010,17 @@ part_size = 26214400
 part_sha = 5b3e60aaf723e8825063f82836fc57e7b1e4a127e75358ac654f7193831101eb
 games = CUSA20317
 desc = Add-On Database
+
+[add_on_entrance_v3]
+name = Add On Entrance V3
+type = mod
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/add_on_entrance_v3/add_on_entrance_v3_v2.tar
+size = 177756160
+sha256 = b94991ba4a51faa2ccf3045a5557ab2eb509504b08913f268e93858e814fe420
+local = 1
+parts = 7
+part_size = 26214400
+part_sha = 2e18cd4945da76365a89043c4083635b209027b0aa6be992bd060ea171e7c0a3,a2e15fead9eb98219f65c1bd326083ce992992c18c4343c42cfcbf8a7a908f5a,51eb47e6cd46e59ad2f823c0cf7bd0c01f874bafa29b6b05acb6d75a36060ebb,69122ac8cffa9a3084fb2481129fb747bf07888fb3b333e6d65aa3641dd8ac0c,e25c00b216a5e55c7226c13235aa3fcc9a16b239cc4c25ea76d9ad3d50631ccc,b79c867ea3f79023314229c5bfa040ebfca03c461d0c0d30d090359b7d424b66,268f5c2ff7f7d8cd1dd9a1e23d53d473a4b9d85097319e5b06d90c0cc30c2c93
+games = CUSA20317
+desc = Add-On Entrance
