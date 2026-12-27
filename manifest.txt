@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798361281
+time = 1798362040
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -246,15 +246,15 @@ games = CUSA20317
 desc = Add-On Scoreboard
 
 [scoreboard_efootball]
-name = Scoreboard Efootball
-type = data
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_efootball/scoreboard_efootball_v1.tar
-size = 14970880
-sha256 = e402a22b786bf6d037e3be0f046c0dbf6fd4c4bc314fde60435a27304aae3f4f
-parts = 1
+name = Scoreboard Sevent
+type = mod
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_efootball/scoreboard_efootball_v2.tar
+size = 40192000
+sha256 = afd0c6e3ce135a0b7a57bc17a684b290a7b996f7e1394133738521340e5b6876
+parts = 2
 part_size = 26214400
-part_sha = e402a22b786bf6d037e3be0f046c0dbf6fd4c4bc314fde60435a27304aae3f4f
+part_sha = c8ccc0652048c151d05c1aff386222d156d216e69cca413857e7048b5852a033,667e05f0ef297a0ad64cb1f5af8f8c5d7710d182944199359f154c0e2b1fdc23
 games = CUSA20317
 desc = Add-On Scoreboard
 
