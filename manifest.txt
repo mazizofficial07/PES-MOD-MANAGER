@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798448898
+time = 1798452303
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1097,13 +1097,13 @@ desc = Add-On Kits, Badge, Boot, And Glove
 [special_dribbling]
 name = Special Dribbling
 type = plugin
-version = 4
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/special_dribbling/special_dribbling_v4.tar
-size = 81920
-sha256 = a5adce31a28b267b99ded96c6c4573c44c788caa1e413cf8cbb2abebfd0d58ce
+version = 5
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/special_dribbling/special_dribbling_v5.tar
+size = 92160
+sha256 = 8efb323120f728eeb80b50827649c984d46c6213fce5abbe484afe0b11b96981
 parts = 1
 part_size = 26214400
-part_sha = a5adce31a28b267b99ded96c6c4573c44c788caa1e413cf8cbb2abebfd0d58ce
+part_sha = 8efb323120f728eeb80b50827649c984d46c6213fce5abbe484afe0b11b96981
 prx = GoldHEN/plugins/dribbling.prx
 games = CUSA20317
 desc = Add-On Dribbling
