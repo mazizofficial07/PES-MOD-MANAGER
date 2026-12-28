@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798420410
+time = 1798424341
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1041,13 +1041,13 @@ desc = Add On Set Piece Intro Spray
 [kit_server]
 name = Kit Server
 type = plugin
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/kit_server/kit_server_v1.tar
-size = 706560
-sha256 = dbb4bc50d241fedfee13791d1f530cfdb422ac397ddedb5d8dc1a109060a5338
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/kit_server/kit_server_v2.tar
+size = 6041600
+sha256 = 3cbbadaf7e0fee03159f854f741278ef0d4e1aa73117ecafa539df6fb32fe744
 parts = 1
 part_size = 26214400
-part_sha = dbb4bc50d241fedfee13791d1f530cfdb422ac397ddedb5d8dc1a109060a5338
+part_sha = 3cbbadaf7e0fee03159f854f741278ef0d4e1aa73117ecafa539df6fb32fe744
 prx = GoldHEN/plugins/kit_server.prx
 games = CUSA20317
 desc = Add-On Kits
