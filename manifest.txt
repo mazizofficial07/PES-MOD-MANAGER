@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798515381
+time = 1798515560
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -54,13 +54,13 @@ desc = Handball v3
 [stadium_server]
 name = Stadium Server
 type = plugin
-version = 57
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/stadium_server/stadium_server_v57.tar
+version = 58
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/stadium_server/stadium_server_v58.tar
 size = 778240
-sha256 = fdae6285d84ede4f5a46996f53b38e2115a4ceb0702e26327345e1e140719c66
+sha256 = b9d3e14cdaf78d1403aef9efe5498ff2bbb1837ee8cd3d850fab50e9eaccf30e
 parts = 1
 part_size = 26214400
-part_sha = fdae6285d84ede4f5a46996f53b38e2115a4ceb0702e26327345e1e140719c66
+part_sha = b9d3e14cdaf78d1403aef9efe5498ff2bbb1837ee8cd3d850fab50e9eaccf30e
 prx = GoldHEN/plugins/stadium_server.prx
 games = CUSA20317
 desc = Add-On Stadium
