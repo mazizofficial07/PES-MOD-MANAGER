@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798647752
+time = 1798647873
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1136,3 +1136,16 @@ part_sha = a9ff07d419b7850ad05f77f689ca5cd194e58d05cd22d5656a737cf4dd392ead
 prx = GoldHEN/plugins/afr_eksternal.prx
 games = CUSA20317
 desc = Add-On Eksternal
+
+[scoreboard_maps]
+name = Scoreboard Maps
+type = mod
+version = 1
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/scoreboard_maps/scoreboard_maps_v1.tar
+size = 10240
+sha256 = 19161c5fca972d9b21b2e8cdc04b0bb680f3903f7ccc10341747f8b464e7971e
+parts = 1
+part_size = 26214400
+part_sha = 19161c5fca972d9b21b2e8cdc04b0bb680f3903f7ccc10341747f8b464e7971e
+games = CUSA20317
+desc = Add-On Scoreboard
