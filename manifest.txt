@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798607239
+time = 1798607294
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1112,13 +1112,13 @@ desc = Add-On Dribbling
 [new_format_competition]
 name = New Format Competition
 type = plugin
-version = 17
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/new_format_competition/new_format_competition_v17.tar
+version = 18
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/new_format_competition/new_format_competition_v18.tar
 size = 133120
-sha256 = 30b4178c3a2b4690e932f53579ba7cb109aefee7276c7e2a6525a4737f3989f0
+sha256 = 61855232289c907df5e6460005f77e698f9724bb6317592398931b520488b8a2
 parts = 1
 part_size = 26214400
-part_sha = 30b4178c3a2b4690e932f53579ba7cb109aefee7276c7e2a6525a4737f3989f0
+part_sha = 61855232289c907df5e6460005f77e698f9724bb6317592398931b520488b8a2
 prx = GoldHEN/plugins/format_kompetisi.prx
 games = CUSA20317
 desc = Add-On Competition
