@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798620529
+time = 1798620657
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -274,13 +274,13 @@ desc = Add-On Scoreboard Team Colors
 [team_alias]
 name = Team Alias
 type = mod
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/team_alias/team_alias_v1.tar
+version = 2
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/team_alias/team_alias_v2.tar
 size = 10240
-sha256 = 61254dbdaba64f051ebf6ef6d415e0df455dcdfaba93d3139e339ce8bb6c5bd2
+sha256 = a73f964577458a05bb2135ddef727437fc5a9396c163a1410c5ac640e8349566
 parts = 1
 part_size = 26214400
-part_sha = 61254dbdaba64f051ebf6ef6d415e0df455dcdfaba93d3139e339ce8bb6c5bd2
+part_sha = a73f964577458a05bb2135ddef727437fc5a9396c163a1410c5ac640e8349566
 games = CUSA20317
 desc = Add-On Scoreboard
 
