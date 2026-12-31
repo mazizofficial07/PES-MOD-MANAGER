@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798733246
+time = 1798733301
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1029,17 +1029,17 @@ games = CUSA20317
 desc = Add-On Entrance
 
 [add_on_set_piece_intro_spray]
-name = Add On SetPiece - Special Dribbling - OVR Fix
+name = Add On SetPiece - Special Dribbling
 type = mod
-version = 11
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/add_on_set_piece_intro_spray/add_on_set_piece_intro_spray_v11.tar
-size = 28426240
-sha256 = 56523e5c8fadbf5781df065d337a303d8bac281525652ebf0f59054f22ebf658
+version = 12
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/add_on_set_piece_intro_spray/add_on_set_piece_intro_spray_v12.tar
+size = 26470400
+sha256 = 48e8a59cf276792b606229ed5594e29cb4a1fa3e226ec8684df5d10492808527
 parts = 2
 part_size = 26214400
-part_sha = 12969209e9b57f7fd0615f35060bb576905e3d3f4e74742d697c26577f6a3230,1194e6173e90fcf16cb08644d0912453abb3b00a256521a597076bc0d796ce6e
+part_sha = 0292c9ad839ec6017220d80c23505086d1b51716348d04d3e7b01c51599279e2,07f0271a31f9504e636f04808c582f46531f5dc852cbf94250ab6eedbe8d2c7e
 games = CUSA20317
-desc = Add On Set Piece Intro Spray - Dribbling - OVR Fix
+desc = Add On Set Piece Intro Spray - Dribbling
 
 [kit_server]
 name = Kit Server
