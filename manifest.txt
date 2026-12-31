@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798688730
+time = 1798689298
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1165,15 +1165,3 @@ part_sha = 08b070dc0917cdc1adf364e4427818ff1bc9fd67526fe16e039c38dd5cfbca76
 games = CUSA20317
 desc = Add-On Scoreboard
 
-[anthems_pack]
-name = Anthems Pack
-type = mod
-version = 1
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/anthems_pack/anthems_pack_v1.tar
-size = 14223360
-sha256 = 2008ec9c8f34bcdac26883c18926009c5daf2ebc9f9ec06c42e187454eb83ba4
-parts = 1
-part_size = 26214400
-part_sha = 2008ec9c8f34bcdac26883c18926009c5daf2ebc9f9ec06c42e187454eb83ba4
-games = CUSA20317
-desc = Add-On Anthems
