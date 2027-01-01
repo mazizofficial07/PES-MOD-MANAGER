@@ -27,7 +27,7 @@ game = CUSA20317 | eFootball PES 2021
 ; conflicts =                              ; peringatan bila keduanya ON
 ; games = CUSA20317                        ; kosong = semua game
 ; desc = Wasit meniup handball + replay kamera tangan.
-time = 1798795273
+time = 1798798234
 revoked = L5ACZFZ5
 revoked = NWVJBYHV
 revoked = 53362HMA
@@ -1128,13 +1128,13 @@ desc = Add-On Competition
 [afr_eksternal]
 name = AFR Eksternal
 type = plugin
-version = 8
-url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/afr_eksternal/afr_eksternal_v8.tar
-size = 28354560
-sha256 = 12b3759191a116ad592c3baa54105551175e2eb312c83f0d5f6e28b029142deb
+version = 9
+url = https://raw.githubusercontent.com/mazizofficial07/PES-MOD-MANAGER/main/paket/afr_eksternal/afr_eksternal_v9.tar
+size = 30187520
+sha256 = cc0b39f695719067d4f680c3c4466de1ffe7d70abf61bca8ab63c5a0b55062d5
 parts = 2
 part_size = 26214400
-part_sha = d4de22289c713b202954bd084317891e3d055582a0626b8d57239e80a30e74ce,8a2e790a561c1c2786758065eb4e89eb8775358ffae72bb1113e3d994f7dba45
+part_sha = 511bcadee7b3512e4b52e6397a5d5e541210aad7e0898987fd6fe77aa8cb7c13,0f37b939a0eaff5d0cde9ef5027fc2887da49ac160870124bc91ebe3b4c66401
 prx = GoldHEN/plugins/afr_eksternal.prx
 games = CUSA20317
 desc = Add-On Eksternal
